@@ -1,0 +1,148 @@
+Interface files are named after the interface they implement with the suffix `.varlink`.
+
+## Keywords
+|Keyword  |Description                                                     |
+|---------|----------------------------------------------------------------|
+|interface|The name of the interface in reverse-domain name notation. It must be the first keyword in the description.|
+|type     |A custom type. The definition of an object/record/structure.    |
+|method   |A method with input and output parameters/objects               |
+|error    |The name of the error and and optional data describing the error|
+
+## Grammar
+All whitespace (space, `\t`, `\r`, or `\n`) is ignored, except inside comments, which are started with `#` and extend to the next `\n`.
+
+Comments that start on a new line and are immediately followed by `interface`, `method`, `type` are documentation for that following declaration. These comments may span multiple lines.
+
+```
+interface
+        "interface" interface_name members
+
+members
+        member
+        member members
+
+member
+        type_alias
+        method
+        error
+
+type_alias
+        "type" name object
+        "type" name enum
+
+method
+        "method" name object "->" object
+
+error
+        "error" name object
+
+type
+        element_type
+        element_type "[]"
+
+element_type
+        basic_type
+        object
+        enum
+        name
+
+basic_type
+        "bool"
+        "int"
+        "float"
+        "string"
+
+object
+        "(" object_fields ")"
+
+object_fields
+        object_field
+        object_field "," object_fields
+
+object_field
+        field_name ":" type
+
+enum
+        "(" enum_fields ")"
+
+enum_fields
+        field_name
+        field_name "," enum_fields
+
+interface_name
+        a valid internet domain name with its components reversed
+
+name
+        [A-Z][A-Za-z0-9]*
+
+field_name
+        [a-z](_?[a-z0-9])*
+```
+
+## Parsing Expression Grammar
+```peg
+whitespace /* Modeled after ECMA-262, 5th ed., 7.2. \v\f removed */
+  = [ \t\u{00A0}\u{FEFF}\u{1680}\u{180E}\u{2000}-\u{200A}\u{202F}\u{205F}\u{3000}]
+
+eol_r /* Modeled after ECMA-262, 5th ed., 7.3. */
+  = "\n"
+  / "\r\n"
+  / "\r"
+  / "\u{2028}"
+  / "\u{2029}"
+
+comment
+    = "#" [^\n\r\u{2028}\u{2029}]* eol_r
+
+eol
+    = whitespace* eol_r
+    / comment
+
+_
+    = whitespace / comment / eol_r
+
+field_name
+    = [a-z](_?[a-z0-9])*
+
+name
+    = [A-Z][A-Za-z0-9]*
+
+interface_name /* no hyphen at begin and end */
+	= [a-z]+ ( '.' [a-z0-9]+ ([-] [a-z0-9]+)* )+
+	  / "xn--" [a-z0-9]+ ( '.' [a-z0-9]+ ([-] [a-z0-9]+)* )+
+
+array
+    = "[]"
+
+type
+    / "bool"    array?
+    / "int"     array?
+    / "float"   array?
+    / "string"  array?
+    / "data"    array?
+    / name      array?
+    / vstruct array?
+
+argument
+    = _* field_name _* ':' _* ( type ++ ',' )
+
+vstruct
+    = '(' ( argument ** ',' ) _* ')'
+
+vtypedef
+    = "type" _+ name _* vstruct
+
+error
+    = "error" _+ name _* vstruct
+
+method
+    = "method" _+ name _* vstruct _* "->" _* vstruct
+
+member
+    = _* m:method
+    / _* t:vtypedef
+    / _* e:error
+
+interface
+	= _* "interface" _+ interface_name eol ( member ++ eol ) _*
+```
