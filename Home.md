@@ -125,10 +125,13 @@ Varlink services are expressed in URI form:
 |SSH                           |_ssh://example.org_             |optional port number [:PORT]          |
 |UNIX socket                   |_unix:/run/org.example.ftl_     |optional access `;mode=0666` parameter|
 |UNIX abstract namespace socket|_unix:@org.example.ftl_         |                                      |
-|executed binary               |_exec:/usr/bin/org.example.ftl_ |                                      |
+|executed binary               |_exec:/usr/bin/org.example.ftl_ |Client-only, uses a UNIX socket       |
 |device node                   |_device:/dev/org.kernel.example_|                                      |
 
 See the [transport screenshot](https://github.com/varlink/documentation/wiki/Screenshots#transports) for examples.
+
+## Activation
+A listen socket might be passed to an executed binary. The file descriptor with the number 3 is used as the service's listen fd, if the environment contains _LISTEN_FDS=1_ for the number of passed file descriptors and _LISTEN_PID=4711_ contains the process id of the started service. See an example implementation for a [service activator](https://github.com/varlink/org.varlink.resolver/blob/master/src/service.c#L127)
 
 ## Resolver
 Public varlink interfaces are registered system-wide by their well-known address, by default _/run/org.varlink.resolver_. The resolver translates a given varlink interface to the service
