@@ -5,6 +5,7 @@
 * [Protocol](Home#protocol)
 * [Service](Home#service)
 * [Address](Home#address)
+* [Activator](Home#Activation)
 * [Resolver](Home#resolver)
 * [Bridge](Home#bridge)
 
