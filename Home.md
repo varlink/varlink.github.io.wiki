@@ -139,7 +139,7 @@ A listen socket might be passed to an executed binary.
 |LISTEN_PID    |_LISTEN_PID=4711_             |The process id of the started service. Should be checked.        |
 |LISTEN_FDNAMES|_LISTEN_FDNAMES=other:varlink_|Colon separated list of names of the passed file descriptors     |
 
-The service activator should pass the options _--varlink=URI_ to the service. The service might want to read the varlink address URI parameters.
+The service activator should pass the command line option _--varlink=URI_ to the service, to make the listening address and possible parameters known to the service. It also shows the listening address in _ps_, which helps to debug a running service.
 
 See an example implementation for a [service activator](https://github.com/cherry-pick/com.redhat.resolver/blob/master/src/service.c#L127).
 
