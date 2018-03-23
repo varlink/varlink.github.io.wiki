@@ -131,7 +131,17 @@ Varlink services are expressed in URI form:
 See the [transport screenshot](https://github.com/varlink/documentation/wiki/Screenshots#transports) for examples.
 
 ## Activation
-A listen socket might be passed to an executed binary. The file descriptor with the number 3 is used as the service's listen fd, if the environment contains _LISTEN_FDS=1_ for the number of passed file descriptors and _LISTEN_PID=4711_ contains the process id of the started service. See an example implementation for a [service activator](https://github.com/cherry-pick/com.redhat.resolver/blob/master/src/service.c#L127).
+A listen socket might be passed to an executed binary.
+
+|Environment   |Example                       |Comment                                                          |
+|--------------|------------------------------|-----------------------------------------------------------------|
+|LISTEN_FDS    |_LISTEN_FDS=2_                |Number of file descriptors passed to the service. It starts at 3.|
+|LISTEN_PID    |_LISTEN_PID=4711_             |The process id of the started service. Should be checked.        |
+|LISTEN_FDNAMES|_LISTEN_FDNAMES=other:varlink_|Colon separated list of names of the passed file descriptors     |
+
+The service activator should pass the options _--varlink=URI_ to the service. The service might want to read the varlink address URI parameters.
+
+See an example implementation for a [service activator](https://github.com/cherry-pick/com.redhat.resolver/blob/master/src/service.c#L127).
 
 ## Resolver
 Public varlink interfaces are registered system-wide by their well-known address, by default _/run/org.varlink.resolver_. The resolver translates a given varlink interface to the service
