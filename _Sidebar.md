@@ -49,5 +49,3 @@
 * [Command Line Tool](https://github.com/varlink/libvarlink/blob/master/tool/)
 * [Linux kernel module](https://github.com/varlink/linux-varlink/)
 * [HTTP Proxy](https://github.com/varlink/org.varlink.http)
-* [Fedora RPM packages](https://copr.fedorainfracloud.org/coprs/g/varlink/varlink/packages/)
-* [Red Hat System API](https://github.com/varlink/redhat-api)
