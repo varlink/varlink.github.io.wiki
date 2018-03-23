@@ -141,7 +141,7 @@ A listen socket might be passed to an executed binary.
 
 The service activator should pass the command line option _--varlink=URI_ to the service, to make the listening address and possible parameters known to the service. It also shows the listening address in _ps_, which helps to debug a running service.
 
-See an example implementation for a [service activator](https://github.com/cherry-pick/com.redhat.resolver/blob/master/src/service.c#L127).
+See an example implementation for a [service activator](https://github.com/cherry-pick/com.redhat.resolver/blob/master/src/service.c#L112).
 
 ## Resolver
 Public varlink interfaces are registered system-wide by their well-known address, by default _/run/org.varlink.resolver_. The resolver translates a given varlink interface to the service
