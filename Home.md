@@ -1,6 +1,6 @@
 Varlink is an interface description format and protocol that aims to make services accessible to both humans and machines in the simplest feasible way.
 
-A varlink interface combines the classic UNIX [command line options](https://en.wikipedia.org/wiki/Command-line_interface), [STDIN/OUT/ERROR](https://en.wikipedia.org/wiki/Standard_streams) text formats, [man pages](https://en.wikipedia.org/wiki/Man_page), service metadata and provides the equivalent on a single file descriptor, a.k.a. [_FD3_](#activation).
+A varlink interface combines the classic UNIX [command line options](https://en.wikipedia.org/wiki/Command-line_interface), [STDIN/OUT/ERROR](https://en.wikipedia.org/wiki/Standard_streams) text formats, [man pages](https://en.wikipedia.org/wiki/Man_page), service metadata and provides the equivalent over a single file descriptor, a.k.a. [_FD3_](#activation).
 
 Varlink is plain-text, type-safe, discoverable, self-documenting, remotable, testable, easy to debug. Varlink is accessible from any programming environment. See the [[Ideals]] page for more. And everybody likes [[Screenshots]].
 
