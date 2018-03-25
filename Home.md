@@ -1,4 +1,8 @@
-Varlink is an interface description format and protocol that aims to make services accessible to both humans and machines in the simplest feasible way. See the [[Ideals]] page for more. And everybody likes [[Screenshots]].
+Varlink is an interface description format and protocol that aims to make services accessible to both humans and machines in the simplest feasible way.
+
+A varlink interface combines and provides the classic UNIX command line options, STDIN/OUT/ERROR text formats, man pages, service metadata into a single file descriptor. Varlink is plain-text, type-safe, discoverable, self-documenting, remotable, easy to understand and debug. Varlink is easily accessible in any programming environment.
+
+See the [[Ideals]] page for more. And everybody likes [[Screenshots]].
 
 ## Interface
 A varlink interface has a reverse-domain name and specifies which methods the interface implements. Each method has named and typed input and output parameters. Complex types can be aliased with the `type` keyword to allow reusing them and to make method signatures easier to read. The interface also specifies the errors that may be returned from its method calls.
