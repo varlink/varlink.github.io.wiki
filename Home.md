@@ -139,7 +139,7 @@ A listen socket a.k.a "FD3" might be passed to a varlink service at startup.
 
 |Environment   |Example                       |Comment                                                          |
 |--------------|------------------------------|-----------------------------------------------------------------|
-|LISTEN_FDS    |_LISTEN_FDS=2_                |Number of file descriptors passed to the service. It always starts at 3. Usually only a single file descriptor is passed.|
+|LISTEN_FDS    |_LISTEN_FDS=2_                |Number of file descriptors passed to the service. It always starts at 3. Usually only a single file descriptor is passed _LISTEN_FDS=1_.|
 |LISTEN_PID    |_LISTEN_PID=4711_             |The process id of the started service. This should match the PID of the started service, otherwise everything should be ignored.|
 |LISTEN_FDNAMES|_LISTEN_FDNAMES=other:varlink_|Colon separated list of names of the passed file descriptors. In case of multiple file descriptors, the varlink file descriptor should be named _varlink_.|
 
