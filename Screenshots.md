@@ -4,7 +4,7 @@ The varlink command line tool with TAB-completion of locally registered interfac
 [![commandline](screenshots/commandline.png)](screenshots/commandine.png)
 
 ## Transports
-The command line tool calling a method that will be locally resolved, call a UNIX-socket directly, executing a binary and connect to that, and calling a remote host over SSH.
+The command line tool calling a method which will be locally resolved, or call a UNIX-socket directly, or execute a binary and connect to it, or call a remote host over SSH.
 
 [![transports](screenshots/transports.png)](screenshots/transports.png)
 
