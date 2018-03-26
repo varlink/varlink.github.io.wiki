@@ -134,6 +134,7 @@ vstruct
 
 vtypedef
     = "type" _+ name _* vstruct
+    / "type" _+ name _* venum
 
 error
     = "error" _+ name _* vstruct
