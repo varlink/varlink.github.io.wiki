@@ -119,9 +119,12 @@ type
     / "int"     array?
     / "float"   array?
     / "string"  array?
-    / "data"    array?
     / name      array?
-    / vstruct array?
+    / venum   array?
+    / vstruct   array?
+
+venum
+    = '(' ( field_name ** ',' ) _* ')'
 
 argument
     = _* field_name _* ':' _* ( type ++ ',' )
