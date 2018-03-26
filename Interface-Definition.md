@@ -120,7 +120,7 @@ type
     / "float"   array?
     / "string"  array?
     / name      array?
-    / venum   array?
+    / venum     array?
     / vstruct   array?
 
 venum
