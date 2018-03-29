@@ -141,9 +141,9 @@ A listen socket a.k.a "FD3" might be passed to a varlink service at startup.
 
 |Environment   |Example                       |Comment                                                          |
 |--------------|------------------------------|-----------------------------------------------------------------|
-|LISTEN_FDS    |_LISTEN_FDS=2_                |Number of file descriptors passed to the service. It always starts at 3. If more than one file descriptor is passed, _LISTEN_FDNAMES_ must identify the _varlink_ file descriptor.|
+|LISTEN_FDS    |_LISTEN_FDS=2_                |Number of file descriptors passed to the service. It always starts at 3. If more than one file descriptor is passed, _LISTEN_FDNAMES_ identifies the _varlink_ file descriptor.|
 |LISTEN_PID    |_LISTEN_PID=4711_             |The process id of the started service. This should match the PID of the started service, otherwise everything should be ignored.|
-|LISTEN_FDNAMES|_LISTEN_FDNAMES=other:varlink_|Colon separated list of names of the passed file descriptors. In case of multiple file descriptors, the varlink file descriptor should be named _varlink_.|
+|LISTEN_FDNAMES|_LISTEN_FDNAMES=other:varlink_|A colon separated list of names of the passed file descriptors.  The varlink file descriptor should be named _varlink_.|
 
 The service activator should pass the command line option _--varlink=[ADDRESS](#address)_ to the service, to make the listening address and possible parameters known to the service. It also shows the listening address in _ps_, which helps to debug a running service.
 
