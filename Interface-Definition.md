@@ -27,7 +27,7 @@ method Add(a: int, b: int) -> (sum: int)
 ```
 
 ## Error
-Error names start with an uppercase character and optionally carry an error object describing the error.
+Error names start with an uppercase character and optionally carry an error object describing the error. The error is identified by its filly-qualified name. Varlink calls can only return well-defined errors specified in the interface description.
 ```go
 error UnknownAction(action: string)
 ```
