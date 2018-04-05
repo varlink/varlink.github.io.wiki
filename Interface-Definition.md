@@ -1,14 +1,16 @@
 Interface files are named after the interface they implement with the suffix `.varlink`.
 
 ## Keywords
-|Keyword  |Description                                                     |
-|---------|----------------------------------------------------------------|
-|interface|The name of the interface in reverse-domain name notation. It must be the first keyword in the description.|
-|type     |A custom type. The definition of an object/record/structure.    |
-|method   |A method with input and output parameters/objects               |
-|error    |The name of the error and and optional data describing the error|
+|Keyword          |Description                                                     |
+|-----------------|----------------------------------------------------------------|
+|interface        |The name of the interface in reverse-domain name notation. It must be the first keyword in the description.|
+|[type](#type)    |A custom type. The definition of an object/record/structure.    |
+|[method](#method)|A method with input and output parameters/objects               |
+|[error]          |The name of the error and and optional data describing the error|
 
 ## Type
+Field names start with a lowercase character. Object declarations specify a field name followed by a colon and a type. Fields are separated by comma.
+
 |Keyword          |Keyword|Description                                    |Example                       |
 |-----------------|-------|-----------------------------------------------|------------------------------|
 |Boolean          |bool   |_true_ or _false_                              |_flag: bool_                  |
@@ -17,6 +19,18 @@ Interface files are named after the interface they implement with the suffix `.v
 |String           |string ||_name: string_                                                               |
 |Object/Dictionary|()     |List of named types, separated by comma        |_(first: int, second: string)_|
 |Enum             |()     |List of names without types, separated by comma|_(this, that, other)_         |
+
+## Method
+Method names start with an uppercase character and specify an input and output parameter object.
+```go
+method Add(a: int, b: int) -> (sum: int)
+```
+
+## Error
+Error names start with an uppercase character and optionally carry an error object describing the error.
+```go
+error UnknownAction(action: string)
+```
 
 ## Grammar
 All whitespace (space, `\t`, `\r`, or `\n`) is ignored, except inside comments, which are started with `#` and extend to the next `\n`.
