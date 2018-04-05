@@ -19,6 +19,7 @@ type MyType (
    example_string: string,
    example_enum: (one, two, three),
    example_struct: (first: int, second: string),
+   example_array: string[],
    example_other_type: MyOtherType
 )
 ```
@@ -31,6 +32,7 @@ type MyType (
 |String           |string |                                               |```name: string```                |
 |Struct           |()     |List of named types, separated by comma        |```(first: int, second: string)```|
 |Enum             |()     |List of names without types, separated by comma|```(this, that, other)```         |
+|Array            |[]     |Array of types                                 |```string[]```                    |
 
 ## Method
 Method names start with an uppercase character and specify an input and output parameter object.
