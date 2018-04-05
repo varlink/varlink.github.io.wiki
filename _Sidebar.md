@@ -18,6 +18,7 @@
 
 ### **[Interface Definition](Interface-Definition)**
 * [Keywords](Interface-Definition#keywords)
+* [Types](Interface-Definition#types)
 * [Grammar](Interface-Definition#grammar)
 * [Parsing Expression Grammar](Interface-Definition#parsing-expression-grammar)
 
