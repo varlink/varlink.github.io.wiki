@@ -8,12 +8,12 @@ Interface files are named after the interface they implement with the suffix `.v
 |method   |A method with input and output parameters/objects               |
 |error    |The name of the error and and optional data describing the error|
 
-## Types
+## Type
 |Keyword          |Keyword|Description                                    |Example                       |
 |-----------------|-------|-----------------------------------------------|------------------------------|
 |Boolean          |bool   |_true_ or _false_                              |_flag: bool_                  |
-|Integer          |int    |Implementation-specific size, usually _int64_  |_whole: int_                  |
-|Floating Point   |float  |Implementation-specific size, usually _IEEE754_|_half: float_                 |
+|Integer          |int    |Implementation-specific size, usually `int64`  |_whole: int_                  |
+|Floating Point   |float  |Implementation-specific size, usually `IEEE754`|_half: float_                 |
 |String           |string ||_name: string_                                                               |
 |Object/Dictionary|()     |List of named types, separated by comma        |_(first: int, second: string)_|
 |Enum             |()     |List of names without types, separated by comma|_(this, that, other)_         |
