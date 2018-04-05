@@ -35,14 +35,14 @@ type MyType (
 |Array            |[]     |Array of types                                 |```string[]```                    |
 
 ## Method
-Method names start with an uppercase character and continue with alphanumeric letters and specify an input and output parameter object.
+Method names start with an uppercase character and continue with alphanumeric letters and specify an input and output parameter struct.
 ```go
 method Add(a: int, b: int) -> (sum: int)
 method Foo(a: int, b: MyType) -> (bar: MyOtherType)
 ```
 
 ## Error
-Error names start with an uppercase character and continue with alphanumeric letters and optionally carry an error object describing the error. The error is identified by its filly-qualified name. Varlink calls can only return well-defined errors specified in the interface description.
+Error names start with an uppercase character and continue with alphanumeric letters and optionally carry an error struct describing the error. The error is identified by its filly-qualified name. Varlink calls can only return well-defined errors specified in the interface description.
 ```go
 error UnknownAction(action: string, more_data: DetailedError)
 ```
