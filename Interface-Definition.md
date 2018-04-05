@@ -42,7 +42,7 @@ method Foo(a: int, b: MyType) -> (bar: MyOtherType)
 ```
 
 ## Error
-Error names start with an uppercase character and continue with alphanumeric letters and optionally carry an error object describing the error. The error is identified by its filly-qualified name. Varlink calls can only return well-defined errors specified in the interface description.
+Error names start with an uppercase character and continue with alphanumeric letters and optionally carry an error object describing the error. The error is identified by its fully-qualified name. Varlink calls can only return well-defined errors specified in the interface description.
 ```go
 error UnknownAction(action: string, more_data: DetailedError)
 ```
