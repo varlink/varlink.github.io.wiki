@@ -6,7 +6,7 @@ Interface files are named after the interface they implement with the suffix `.v
 |interface        |The name of the interface in reverse-domain name notation. It must be the first keyword in the description.|
 |[type](#type)    |A custom type. The definition of an object/record/structure.    |
 |[method](#method)|A method with input and output parameters/objects               |
-|[error]          |The name of the error and and optional data describing the error|
+|[error](#error)  |The name of the error and and optional data describing the error|
 
 ## Type
 Field names start with a lowercase character. Object declarations specify a field name followed by a colon and a type. Fields are separated by comma.
