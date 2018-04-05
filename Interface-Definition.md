@@ -11,14 +11,26 @@ Interface files are named after the interface they implement with the suffix `.v
 ## Type
 Field names start with a lowercase character. Object declarations specify a field name followed by a colon and a type. Fields are separated by comma.
 
-|Keyword          |Keyword|Description                                    |Example                       |
-|-----------------|-------|-----------------------------------------------|------------------------------|
-|Boolean          |bool   |_true_ or _false_                              |_flag: bool_                  |
-|Integer          |int    |Implementation-specific size, usually `int64`  |_whole: int_                  |
-|Floating Point   |float  |Implementation-specific size, usually `IEEE754`|_half: float_                 |
-|String           |string ||_name: string_                                                               |
-|Object/Dictionary|()     |List of named types, separated by comma        |_(first: int, second: string)_|
-|Enum             |()     |List of names without types, separated by comma|_(this, that, other)_         |
+```go
+type MyType (
+   example_bool: bool,
+   example_int: int,
+   example_float: float,
+   example_string: string,
+   example_enum: (one, two, three),
+   example_struct: (first: int, second: string),
+   example_other_type: MyOtherType
+)
+```
+
+|Type             |Keyword|Description                                    |Example                           |
+|-----------------|-------|-----------------------------------------------|----------------------------------|
+|Boolean          |bool   |_true_ or _false_                              |```flag: bool```                  |
+|Integer          |int    |Implementation-specific size, usually `int64`  |```whole: int```                  |
+|Floating Point   |float  |Implementation-specific size, usually `IEEE754`|```half: float```                 |
+|String           |string |                                               |```name: string```                |
+|Struct           |()     |List of named types, separated by comma        |```(first: int, second: string)```|
+|Enum             |()     |List of names without types, separated by comma|```(this, that, other)```         |
 
 ## Method
 Method names start with an uppercase character and specify an input and output parameter object.
