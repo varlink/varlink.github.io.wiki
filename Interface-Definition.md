@@ -9,7 +9,7 @@ Interface files are named after the interface they implement with the suffix `.v
 |[error](#error)  |The name of the error and and optional data describing the error|
 
 ## Type
-Field names start with a lowercase character. Object declarations specify a field name followed by a colon and a type. Fields are separated by comma.
+Field names start with a lowercase character and continue with alphanumeric letters. ```_``` can appear in the middle of the field name, but not at the beginning or at the end. Object declarations specify a field name followed by a colon and a type. Fields are separated by comma.
 
 ```go
 type MyType (
