@@ -18,7 +18,9 @@
 
 ### **[Interface Definition](Interface-Definition)**
 * [Keywords](Interface-Definition#keywords)
-* [Types](Interface-Definition#types)
+* [Type](Interface-Definition#type)
+* [Method](Interface-Definition#method)
+* [Error](Interface-Definition#error)
 * [Grammar](Interface-Definition#grammar)
 * [Parsing Expression Grammar](Interface-Definition#parsing-expression-grammar)
 
