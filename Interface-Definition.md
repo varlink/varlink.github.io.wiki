@@ -9,7 +9,7 @@ Interface files are named after the interface they implement with the suffix `.v
 |[error](#error)  |The name of the error and and optional data describing the error|
 
 ## Type
-With ```type``` a structure of fields can be defined. Following the ```type``` keyword the type name has to be specified. Type names have to start with an uppercase character and continue with alphanumeric letters. Enclosed in ```()``` the declaration of the various fields follows. Field names start with a lowercase character and continue with alphanumeric letters. ```_``` can appear in the middle of the field name, but not at the beginning or at the end. Object declarations specify a field name followed by a colon and a type. Fields are separated by comma.
+With ```type``` a structure of fields (object) can be defined. Following the ```type``` keyword the type name has to be specified. Type names have to start with an uppercase character and continue with alphanumeric letters. Enclosed in ```()``` the declaration of the various fields follows. Field names start with a lowercase character and continue with alphanumeric letters. ```_``` can appear in the middle of the field name, but not at the beginning or at the end. Object declarations specify a field name followed by a colon and a type. Fields are separated by comma.
 
 ```go
 type MyType (
@@ -30,19 +30,19 @@ type MyType (
 |Integer          |int    |Implementation-specific size, usually `int64`  |```whole: int```                  |
 |Floating Point   |float  |Implementation-specific size, usually `IEEE754`|```half: float```                 |
 |String           |string |                                               |```name: string```                |
-|Struct           |()     |List of named types, separated by comma        |```(first: int, second: string)```|
+|Object           |()     |Structure of named types, separated by comma   |```(first: int, second: string)```|
 |Enum             |()     |List of names without types, separated by comma|```(this, that, other)```         |
 |Array            |[]     |Array of types                                 |```string[]```                    |
 
 ## Method
-Method names start with an uppercase character and continue with alphanumeric letters and specify an input and output parameter struct.
+Method names start with an uppercase character and continue with alphanumeric letters and specify an input and output parameter object.
 ```go
 method Add(a: int, b: int) -> (sum: int)
 method Foo(a: int, b: MyType) -> (bar: MyOtherType)
 ```
 
 ## Error
-Error names start with an uppercase character and continue with alphanumeric letters and optionally carry an error struct describing the error. The error is identified by its filly-qualified name. Varlink calls can only return well-defined errors specified in the interface description.
+Error names start with an uppercase character and continue with alphanumeric letters and optionally carry an error object describing the error. The error is identified by its filly-qualified name. Varlink calls can only return well-defined errors specified in the interface description.
 ```go
 error UnknownAction(action: string, more_data: DetailedError)
 ```
