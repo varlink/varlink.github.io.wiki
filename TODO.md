@@ -1,8 +1,3 @@
-- ### Next
-  - field names any case
-  - maybes: ?int, ?string[]
-  - type object?
-
 - ### Kernel
   - org.varlink.service in Info()
 
