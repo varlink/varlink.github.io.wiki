@@ -1,11 +1,13 @@
-- field names any case
-- maybes: ?int, ?string[]
-- type object
-- []string or string[]
+- ### Next
+  - field names any case
+  - maybes: ?int, ?string[]
+  - type object?
 
-- kernel: org.varlink.service in Info()
+- ### Kernel
+  - org.varlink.service in Info()
 
-- unix:foo;mode=0666 - ignore unknown values
+- ### C
+  - unix:foo;mode=0666 - ignore unknown values
 
 - ### Future
   - `upgrade` the connection to a foreign protocol
