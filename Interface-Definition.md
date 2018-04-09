@@ -19,7 +19,7 @@ type MyType (
    example_string: string,
    example_enum: (one, two, three),
    example_struct: (first: int, second: string),
-   example_array: string[],
+   example_array: []string,
    example_other_type: MyOtherType
 )
 ```
@@ -32,7 +32,8 @@ type MyType (
 |String           |string |                                               |```name: string```                |
 |Object           |()     |Structure of named types, separated by comma   |```(first: int, second: string)```|
 |Enum             |()     |List of names without types, separated by comma|```(this, that, other)```         |
-|Array            |[]     |Array of types                                 |```string[]```                    |
+|Array            |[]     |Array of types                                 |```[]string```                    |
+|Nullable         |?      |Nullable type/Maybe                            |```?string```                     |
 
 ## Method
 Method names start with an uppercase character and continue with alphanumeric letters and specify an input and output parameter object.
@@ -77,7 +78,8 @@ error
 
 type
         element_type
-        element_type "[]"
+        "[]" element_type
+        "?" element_typ
 
 element_type
         basic_type
@@ -115,7 +117,7 @@ name
         [A-Z][A-Za-z0-9]*
 
 field_name
-        [a-z](_?[a-z0-9])*
+        [A-Za-z](_?[A-Za-z0-9])*
 ```
 
 ## Parsing Expression Grammar
@@ -153,14 +155,17 @@ interface_name /* no hyphen at begin and end */
 array
     = "[]"
 
+maybe
+   = "?"
+
 type
-    / "bool"    array?
-    / "int"     array?
-    / "float"   array?
-    / "string"  array?
-    / name      array?
-    / venum     array?
-    / vstruct   array?
+    / maybe? array? "bool"
+    / maybe? array? "int"
+    / maybe? array? "float"
+    / maybe? array? "string"
+    / maybe? array? name
+    / maybe? array? venum
+    / maybe? array? vstruct
 
 venum
     = '(' ( field_name ** ',' ) _* ')'
