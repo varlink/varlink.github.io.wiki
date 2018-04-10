@@ -34,7 +34,7 @@ type MyType (
 |Enum             |()     |List of names without types, separated by comma|```(this, that, other)```         |
 |Array            |[]     |Array of types                                 |```[]string```                    |
 |Nullable         |?      |Nullable type/Maybe                            |```?string```                     |
-|Foreign object   |object |Foreign object                                 |```payload: object```             |
+|Foreign object   |object |Foreign untyped/raw object                     |```payload: object```             |
 
 ## Method
 Method names start with an uppercase character and continue with alphanumeric letters and specify an input and output parameter object.
