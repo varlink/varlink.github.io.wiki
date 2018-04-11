@@ -27,16 +27,17 @@ type MyType (
 ```
 
 |Type             |Keyword|Description                                    |Example                           |
-|-----------------|-------|-----------------------------------------------|----------------------------------|
-|Boolean          |bool   |_true_ or _false_                              |```flag: bool```                  |
-|Integer          |int    |Implementation-specific size, usually `int64`  |```whole: int```                  |
-|Floating Point   |float  |Implementation-specific size, usually `IEEE754`|```half: float```                 |
-|String           |string |                                               |```name: string```                |
-|Object           |()     |Structure of named types, separated by comma   |```(first: int, second: string)```|
-|Enum             |()     |List of names without types, separated by comma|```(this, that, other)```         |
-|Array            |[]     |Array of types                                 |```[]string```                    |
-|Nullable         |?      |Nullable type/Maybe                            |```?string```                     |
-|Foreign object   |object |Foreign untyped/raw object                     |```payload: object```             |
+|-----------------|--------|-----------------------------------------------|----------------------------------|
+|Boolean          |bool    |_true_ or _false_                              |```flag: bool```                  |
+|Integer          |int     |Implementation-specific size, usually `int64`  |```whole: int```                  |
+|Floating Point   |float   |Implementation-specific size, usually `IEEE754`|```half: float```                 |
+|String           |string  |                                               |```name: string```                |
+|Object           |()      |Structure of named types, separated by comma   |```(first: int, second: string)```|
+|Enum             |()      |List of names without types, separated by comma|```(this, that, other)```         |
+|Map/Dictionary   |[string]|Map of types with a unique string as key       |```[string]string)```             |
+|Array            |[]      |Array of types                                 |```[]string```                    |
+|Nullable         |?       |Nullable type/Maybe                            |```?string```                     |
+|Foreign object   |object  |Foreign untyped/raw object                     |```payload: object```             |
 
 ## Method
 Method names start with an uppercase character and continue with alphanumeric letters and specify an input and output parameter object.
