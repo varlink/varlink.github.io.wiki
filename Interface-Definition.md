@@ -34,8 +34,8 @@ type MyType (
 |String           |string  |                                               |```name: string```                |
 |Object           |()      |Structure of named types, separated by comma   |```(first: int, second: string)```|
 |Enum             |()      |List of names without types, separated by comma|```(this, that, other)```         |
-|Map/Dictionary   |[string]|Map of types with a unique string as key       |```[string]string```             |
-|Array            |[]      |Array of types                                 |```[]string```                    |
+|Map/Dictionary   |[string]|Map of types with a unique string as key       |```[string]int```                 |
+|Array            |[]      |Array of types                                 |```[]int```                       |
 |Nullable         |?       |Nullable type/Maybe                            |```?string```                     |
 |Foreign object   |object  |Foreign untyped/raw object                     |```payload: object```             |
 
