@@ -20,6 +20,8 @@ type MyType (
    example_enum: (one, two, three),
    example_struct: (first: int, second: string),
    example_array: []string,
+   example_nullable: ?string,
+   example_nullable_array_struct: ?[](first: int, second: string),
    example_other_type: MyOtherType
 )
 ```
