@@ -77,7 +77,6 @@ method
 error
         "error" name object
 
-
 type
         element_type
         "?" element_type
