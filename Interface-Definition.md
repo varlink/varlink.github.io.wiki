@@ -77,18 +77,17 @@ method
 error
         "error" name object
 
+
 type
         element_type
-        "[]" element_type
-        "?" element_typ
+        "?" element_type
+        "[]" type
+        "?" "[]" type
 
 element_type
-        basic_type
         object
         enum
         name
-
-basic_type
         "bool"
         "int"
         "float"
@@ -159,7 +158,7 @@ array
 maybe
    = "?"
 
-basictype
+element_type
     = "bool"
     / "int"
     / "float"
@@ -169,9 +168,9 @@ basictype
     / vstruct
 
 type
-    = basictype
+    = element_type
+    / maybe element_type
     / array type
-    / maybe basictype
     / maybe array type
 
 venum
