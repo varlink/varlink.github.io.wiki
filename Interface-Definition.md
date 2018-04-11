@@ -159,14 +159,20 @@ array
 maybe
    = "?"
 
+basictype
+    = "bool"
+    / "int"
+    / "float"
+    / "string"
+    / name
+    / venum
+    / vstruct
+
 type
-    / maybe? array? "bool"
-    / maybe? array? "int"
-    / maybe? array? "float"
-    / maybe? array? "string"
-    / maybe? array? name
-    / maybe? array? venum
-    / maybe? array? vstruct
+    = basictype
+    / array type
+    / maybe basictype
+    / maybe array type
 
 venum
     = '(' ( field_name ** ',' ) _* ')'
