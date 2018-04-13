@@ -11,7 +11,7 @@ A varlink interface has a reverse-domain name and specifies which methods the in
 
 Everything can be documented by adding a comment immediately before it. The documentation is provided to clients as structured data on a well-known service interface.
 
-See the [Interface Definition](Interface-Definition) for how to parse an interface file.
+See the [Interface Definition](Interface-Definition) about the varlink syntax and how to parse an interface file.
 
 ```nim
 # Interface to jump a spacecraft to another point in space. The 
