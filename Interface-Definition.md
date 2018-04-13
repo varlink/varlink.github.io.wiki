@@ -17,9 +17,12 @@ type MyType (
    example_int: int,
    example_float: float,
    example_string: string,
+   example_object: object,
    example_enum: (one, two, three),
    example_struct: (first: int, second: string),
    example_array: []string,
+   example_dictionary: [string]string,
+   example_stringset: [string](),
    example_nullable: ?string,
    example_nullable_array_struct: ?[](first: int, second: string),
    example_other_type: MyOtherType
