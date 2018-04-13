@@ -46,7 +46,7 @@ type MyType (
 Method names start with an uppercase character and continue with alphanumeric letters and specify an input and output parameter object.
 ```go
 method Add(a: int, b: int) -> (sum: int)
-method Foo(a: int, b: MyType) -> (bar: MyOtherType)
+method Foo(a: int, b: MyType) -> (bar: MyOtherType, baz: float, more: (i: int, f: float, s: string))
 ```
 
 ## Error
