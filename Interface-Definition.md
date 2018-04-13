@@ -85,27 +85,30 @@ error
 
 type
         element_type
-        "?" element_type
         "[]" type
+        "[string]" type
+        "?" element_type
         "?" "[]" type
+        "?" "[string]" type
 
 element_type
-        object
+        struct
         enum
         name
         "bool"
         "int"
         "float"
         "string"
+        "object"
 
-object
-        "(" object_fields ")"
+struct
+        "(" struct_fields ")"
 
-object_fields
-        object_field
-        object_field "," object_fields
+struct_fields
+        struct_field
+        struct_field "," struct_fields
 
-object_field
+struct_field
         field_name ":" type
 
 enum
@@ -168,6 +171,7 @@ element_type
     / "int"
     / "float"
     / "string"
+    / "object"
     / name
     / venum
     / vstruct
@@ -176,7 +180,9 @@ type
     = element_type
     / maybe element_type
     / array type
+    / dict type
     / maybe array type
+    / maybe dict type
 
 venum
     = '(' ( field_name ** ',' ) _* ')'
