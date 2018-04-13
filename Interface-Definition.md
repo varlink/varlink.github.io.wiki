@@ -159,6 +159,8 @@ name
 interface_name /* no hyphen at begin and end */
 	= [a-z]+ ( '.' [a-z0-9]+ ([-] [a-z0-9]+)* )+
 	  / "xn--" [a-z0-9]+ ( '.' [a-z0-9]+ ([-] [a-z0-9]+)* )+
+dict
+    = "[string]"
 
 array
     = "[]"
