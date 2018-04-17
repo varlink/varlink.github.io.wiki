@@ -3,13 +3,3 @@
 
 - ### Future
   - `upgrade` the connection to a foreign protocol
-
-- ### Interfaces
-  - machine (hostname, reboot, info, locale, timezone)
-  - services
-  - logging
-  - time
-  - network
-  - storage
-  - packages
-  - virtualization
