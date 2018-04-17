@@ -1,6 +1,3 @@
-- ### Kernel
-  - org.varlink.service in Info()
-
 - ### C
   - unix:foo;mode=0666 - ignore unknown values
 
