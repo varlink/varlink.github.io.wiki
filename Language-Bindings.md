@@ -32,4 +32,4 @@ Now run your client against it and run well known clients like python or rust
 from https://github.com/varlink/ against your server. If all works out, then
 your new language bindings should be varlink certified.
 
-[![varlink-certified](images/varlink-certified.png|width=100)](Certified)
+[![varlink](images/varlink-certified.png)](Certified)
