@@ -33,7 +33,7 @@ from https://github.com/varlink/ against your server. If all works out, then
 your new language bindings should be varlink certified.
 
 ```markdown
-[<img src="https://raw.githubusercontent.com/wiki/varlink/documentation/images/varlink-certified.png" alt="varlink-certified" width="240" height="73">](https://raw.githubusercontent.com/wiki/varlink/documentation/images/varlink-certified.png)
+[<img src="https://raw.githubusercontent.com/wiki/varlink/documentation/images/varlink-certified.png" alt="varlink-certified" width="240" height="73">](https://github.com/varlink/documentation/wiki/Language-Bindings)
 ```
 
-[<img src="https://raw.githubusercontent.com/wiki/varlink/documentation/images/varlink-certified.png" alt="varlink-certified" width="240" height="73">](https://raw.githubusercontent.com/wiki/varlink/documentation/images/varlink-certified.png)
+[<img src="https://raw.githubusercontent.com/wiki/varlink/documentation/images/varlink-certified.png" alt="varlink-certified" width="240" height="73">](https://github.com/varlink/documentation/wiki/Language-Bindings)
