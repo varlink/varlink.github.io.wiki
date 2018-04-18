@@ -17,7 +17,7 @@ Write a varlink client for org.varlink.certification calling the methods:
 ```Start(), Test01(), Test02(…), …, Testxx(…), End()```
 
 The return value of the previous call should be the argument of the next call.
-See the example clients in [python](https://github.com/varlink/python/blob/master/varlink/tests/test_certification.py) or [rust](https://github.com/varlink/rust/blob/master/examples/certification/src/main.rs#L216-L259)
+See the example clients in [python](https://github.com/varlink/python/blob/master/varlink/tests/test_certification.py) or [rust](https://github.com/varlink/rust/blob/master/varlink-certification/src/main.rs#L216-L259)
 
 Then you test your client against the python varlink server:
 
