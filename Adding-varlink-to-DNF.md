@@ -85,7 +85,7 @@ Last metadata expiration check: 0:04:35 ago on Mi 21 Feb 2018 10:02:42 CET.
 
 The ```dnf-varlink-3``` executable can also be started in server mode
 ```bash
-$ ./bin/dnf-varlink-3 unix:@com.redhat.packages
+$ ./bin/dnf-varlink-3 --varlink=unix:@com.redhat.packages
 ```
 
 And a client can talk to it via the unix socket
