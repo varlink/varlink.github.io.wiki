@@ -38,7 +38,7 @@ The ```DnfVarlinkService``` class is tagged with the ```@service.interface('com.
 
 For our showcase, we implement only the ```List``` method. First we create the ```search_pattern``` according to the ```packages``` parameter. After querying the packages with ```base._do_package_lists()```, the returned lists have to be processed to fit the ```Package``` type specified in the varlink ```com.redhat.packages``` interface.
 
-The ```varlink.ThreadingServer``` class, which is a subclass of [socketserver.BaseServer](https://docs.python.org/3.3/library/socketserver.html) is used to serve from the URL, which is passed in ```argv[1]``` (for dnf ```args[0]```). ```varlink.ThreadingServer```, ```varlink.ForkingServer``` and ```varlink.Server``` parse the varlink URI address, check for socket activation (LISTEN_FD) and bind a socket for us.
+The ```varlink.ThreadingServer``` class, which is a subclass of [socketserver.BaseServer](https://docs.python.org/3/library/socketserver.html) is used to serve from the URL, which is passed in ```argv[1]``` (for dnf ```args[0]```). ```varlink.ThreadingServer```, ```varlink.ForkingServer``` and ```varlink.Server``` parse the varlink URI address, check for socket activation (LISTEN_FD) and bind a socket for us.
 
 ```main()``` is called from the [dnf-varlink](https://github.com/haraldh/dnf/blob/varlink/bin/dnf-varlink.in) cli utility following ```dnf-automatic``` and ```dnf-cli``` in the [bin](https://github.com/haraldh/dnf/tree/varlink/bin) directory.
 
