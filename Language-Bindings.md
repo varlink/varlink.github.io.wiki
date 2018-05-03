@@ -1,8 +1,8 @@
 # Existing language bindings
-* [python](https://github.com/varlink/python)
-* [go](https://github.com/varlink/go)
-* [rust](https://github.com/varlink/rust)
 * [C](https://github.com/varlink/libvarlink)
+* [Go](https://github.com/varlink/go)
+* [Python](https://github.com/varlink/python)
+* [Rust](https://github.com/varlink/rust)
 
 # How to test new language bindings
 
