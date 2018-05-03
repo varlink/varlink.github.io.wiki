@@ -32,11 +32,16 @@
 * [Errors](Ideals#errors)
 * [Testing](Ideals#testing)
 
+### **[Language Bindings](Language-Bindings)**
+* [C](Language-Bindings#c)
+* [Go](Language-Bindings#go)
+* [Python](Language-Bindings#python)
+* [Rust](Language-Bindings#rust)
+
 ### **[[Clients]]**
 * [Varlink Command Line Tool](Clients#varlink-command-line-tool)
 * [socat](Clients#socat)
 * [Python](Clients#python)
-* [Language Bindings](Language-Bindings)
 
 ### **[[Screenshots]]**
 * [Command Line](Screenshots#commandline)
