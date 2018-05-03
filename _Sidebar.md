@@ -53,6 +53,7 @@
 
 ### **Showcases**
 * [DNF](Adding-varlink-to-DNF)
+* [podman](https://github.com/projectatomic/libpod/blob/master/cmd/podman/varlink/io.projectatomic.podman.varlink)
 
 ### **External Links**
 * [Command Line Tool](https://github.com/varlink/libvarlink/blob/master/tool/)
