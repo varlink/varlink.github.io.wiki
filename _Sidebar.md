@@ -55,7 +55,6 @@
 * [DNF](Adding-varlink-to-DNF)
 
 ### **External Links**
-* [C Library API](https://github.com/varlink/libvarlink/blob/master/lib/varlink.h)
 * [Command Line Tool](https://github.com/varlink/libvarlink/blob/master/tool/)
 * [Linux kernel module](https://github.com/varlink/linux-varlink/)
 * [HTTP Proxy](https://github.com/varlink/org.varlink.http)
