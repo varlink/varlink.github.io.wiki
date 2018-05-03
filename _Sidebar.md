@@ -37,6 +37,7 @@
 * [Go](https://github.com/varlink/go)
 * [Python](https://github.com/varlink/python)
 * [Rust](https://github.com/varlink/rust)
+* [Certification](Language-Bindings#how-to-test-new-language-bindings)
 
 ### **[[Clients]]**
 * [Varlink Command Line Tool](Clients#varlink-command-line-tool)
