@@ -4,7 +4,7 @@
 - ### Future
   - `upgrade` the connection to a foreign protocol
 
-'''go
+```go
 # Interface to resolve reverse-domain interface names to
 # service adresses
 interface org.varlink.machine
@@ -27,4 +27,4 @@ method ResolveInterface(name: string) -> (address: string)
 method ResolveMachine(name: string) -> (address: string)
 
 error NotFound (name: string)
-'''
+```
