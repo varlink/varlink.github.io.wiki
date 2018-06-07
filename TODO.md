@@ -5,12 +5,11 @@
   - `upgrade` the connection to a foreign protocol
 
 ```go
-# Interface to resolve reverse-domain interface names to
-# service adresses
+# Machine Information Interface
 interface org.varlink.machine
 
-# Get a list of all interfaces, nested machines and information
-# about the machines's identity.
+# Get information about this machine, a list of all its
+# interfaces and nested machines.
 method GetInfo() -> (
   vendor: string,
   product: string,
