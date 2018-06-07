@@ -6,7 +6,7 @@
 
 ```go
 # Machine Information Interface
-# interface org.varlink.machine
+interface org.varlink.machine
 
 # Get information about this machine, a list of all its
 # interfaces and nested machines.
